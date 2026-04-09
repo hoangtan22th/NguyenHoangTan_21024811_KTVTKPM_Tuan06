@@ -1,0 +1,12 @@
+
+const IP_USER_SERVICE = '172.16.33.169'; 
+const IP_FOOD_SERVICE = '172.16.33.175'; 
+const IP_ORDER_SERVICE = '172.16.33.165'; 
+const IP_PAYMENT_SERVICE = '172.16.33.163'; 
+
+export const API_URLS = {
+  USER: `http://${IP_USER_SERVICE}:8081`,
+  FOOD: `http://${IP_FOOD_SERVICE}:8082`,
+  ORDER: `http://${IP_ORDER_SERVICE}:8083`,
+  PAYMENT: `http://${IP_PAYMENT_SERVICE}:8084`,
+};
